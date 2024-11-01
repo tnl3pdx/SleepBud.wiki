@@ -1,4 +1,5 @@
 10/31/2024
+
 I2C connection:
 - To calculate resistor for I2C pullup, used https://www.ti.com/lit/an/slva689/slva689.pdf?ts=1730373190625 as reference.
 - For testing, used 5k for pullup
