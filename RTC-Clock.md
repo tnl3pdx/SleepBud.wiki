@@ -1,3 +1,9 @@
+Libraries that are used for RTC implementation:
+- [NTPClient](https://github.com/arduino-libraries/NTPClient)
+- [ESP32 Wifi](https://github.com/espressif/arduino-esp32/tree/master/libraries/WiFi)
+- [I2C RTC](https://github.com/cvmanjoo/RTC)
+- [Wire (I2C)](https://github.com/espressif/arduino-esp32/tree/master/libraries/Wire)
+
 10/31/2024
 
 I2C connection:
