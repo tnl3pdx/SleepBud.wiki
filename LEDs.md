@@ -1,6 +1,5 @@
 For programming the WS2812B LEDs, the following libraries are used:
-- FastLED
-- enumLED (custom library)
+- [FastLED](https://github.com/FastLED/FastLED)
 
 # 11/5/2024 (Truong)
 
