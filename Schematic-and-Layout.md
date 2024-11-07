@@ -1,3 +1,5 @@
+[Link to Schematic Folder](https://github.com/tnl3pdx/SleepBud/tree/main/KiCad%20Schematics/SleepBud)
+
 Schematic Version 1.2:
 [SleepBud Schematic V1.2.pdf](https://github.com/user-attachments/files/17657342/SleepBud.Schematic.V1.2.pdf)
 
