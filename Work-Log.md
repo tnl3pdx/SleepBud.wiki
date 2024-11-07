@@ -1,1 +1,0 @@
-Logs of work will be updated under this footer:
