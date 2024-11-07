@@ -17,8 +17,8 @@ Reference Datasheet: [TXS0108E](https://www.ti.com/lit/ds/symlink/txs0108e.pdf?t
 - 1 of these arrays are used to display current mode when clicking the mode button
 - 1 of these arrays are used for the lamp lighting
 
-## Custom Library
-- Using FastLED with a custom library as a wrapper will help with reducing the amount of code needed for a specific action.
+## Custom Functions
+- Using FastLED with custom functions as a wrapper will help with reducing the amount of code needed for a specific action.
 - Action 1: Write a number to a 7-segment display
 - Action 2: Select mode of clock on 2-segment display
 - Action 3: Single-color lighting for lamp section
