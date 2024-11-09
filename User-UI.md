@@ -1,7 +1,7 @@
 For user interface, the following libraries are used for implementation:
 - [Preferences (ESP32)](https://github.com/espressif/arduino-esp32/blob/master/libraries/Preferences/src/Preferences.h)
 
-### 11/8/2024 (Truong) - Preferences for Clock Menu
+# 11/8/2024 (Truong) - Preferences for Clock Menu
 ## Pre-UI Requirements:
 - For the situation that the clock loses power, data such as sleeping time, brightness, and time offset all need to be saved.
 - To do this, the ESP32 S3 has an internal non-volatile flash, meaning that data can be stored even after power is cut off.
