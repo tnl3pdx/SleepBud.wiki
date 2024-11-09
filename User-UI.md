@@ -14,4 +14,4 @@ For user interface, the following libraries are used for implementation:
 - (int) utcOffset: time offset for correcting UTC time to local time
 - (bool) configInit: checks if namespace has been initialized on ESP32
 
-Note: Alarm is not saved on ESP32 flash, it is already saved on the RTC module.
+Note: Alarm time is not saved on ESP32 flash, it is already saved on the RTC module.
