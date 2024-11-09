@@ -15,6 +15,8 @@ Libraries that are used for RTC implementation:
 - Allows for easy setup of time, date, and alarms.
 
 ## 11/8/2024
+
+### Parameters
 - For integration, needed to have saved parameters that can be used to pick if the clock needed an update to the WiFi server.
 - Used Parameters to save values such as time update, sleep time, and UTC offset for RTC.
 
