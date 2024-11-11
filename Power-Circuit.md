@@ -5,6 +5,7 @@ For input voltage, the SB uses:
 11/1/2024
 
 Datasheet
+
 -[Datasheet](https://mm.digikey.com/Volume0/opasdata/d220001/medias/docus/5011/AMS1117.pdf)
 
 For power circuit protection, need a way to switch between power supplies.
