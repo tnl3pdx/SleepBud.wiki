@@ -4,6 +4,9 @@ Libraries that are used for RTC implementation:
 - [I2C RTC](https://github.com/cvmanjoo/RTC)
 - [Wire (I2C)](https://github.com/espressif/arduino-esp32/tree/master/libraries/Wire)
 
+Datasheet
+- [Datasheet](https://www.elecrow.com/download/DS3231.pdf?srsltid=AfmBOop4AML5uG_nJeaTD3GWvjAqQzWMx1ejLxBGWtO2Z1rqv34SyiHt)
+
 ## 10/31/2024 (Truong)
 
 ### I2C connection
