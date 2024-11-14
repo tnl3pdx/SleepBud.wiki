@@ -10,3 +10,5 @@
 
 ## Functional Decomposition
 [ECE 411 - Group 3 - Functional Decomposition.pdf](https://github.com/user-attachments/files/17743964/ECE.411.-.Group.3.-.Functional.Decomposition.pdf)
+
+## BOM
