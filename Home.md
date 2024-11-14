@@ -1,11 +1,12 @@
-
+##PDS Documents
 [Team 3 - Product Description Specification (PDS) Outline (1).pdf](https://github.com/user-attachments/files/17441698/Team.3.-.Product.Description.Specification.PDS.Outline.1.pdf)
 
 [Team 3 - Product Description Specification (PDS) Outline (v2).pdf](https://github.com/user-attachments/files/17623037/Team.3.-.Product.Description.Specification.PDS.Outline.v2.pdf)
 
 Revision v2 contains updated L0 and L1 to adjust to the feedback received on previous version. Design specifications were also updated.
 
+##Design Matrix
 [Team 3 - Design Matrix & AHP Methodologies-2.pdf](https://github.com/user-attachments/files/17528290/Team.3.-.Design.Matrix.AHP.Methodologies-2.pdf)
 
-
+## Functional Decomposition
 [ECE 411 - Group 3 - Functional Decomposition.pdf](https://github.com/user-attachments/files/17743964/ECE.411.-.Group.3.-.Functional.Decomposition.pdf)
