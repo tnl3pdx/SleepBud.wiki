@@ -11,7 +11,7 @@ For input voltage, the SB uses:
 For power circuit protection, need a way to switch between power supplies.
 - Will use P-channel MOSFET for switching the 12V power off if 5V USB is present.
 
-# 11/13/2024
+## 11/13/2024
 - For LED power, AMS1117 can not supply the required 4 Amps of current for all LEDs.
 - Instead, using the AZ1084CD chip which can provide up to 5 Amps
 
