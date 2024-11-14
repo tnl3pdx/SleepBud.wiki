@@ -7,3 +7,5 @@ Revision v2 contains updated L0 and L1 to adjust to the feedback received on pre
 
 [Team 3 - Design Matrix & AHP Methodologies-2.pdf](https://github.com/user-attachments/files/17528290/Team.3.-.Design.Matrix.AHP.Methodologies-2.pdf)
 
+
+[ECE 411 - Group 3 - Functional Decomposition.pdf](https://github.com/user-attachments/files/17743964/ECE.411.-.Group.3.-.Functional.Decomposition.pdf)
