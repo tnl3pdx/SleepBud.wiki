@@ -15,3 +15,13 @@ For user interface, the following libraries are used for implementation:
 - (bool) configInit: checks if namespace has been initialized on ESP32
 
 Note: Alarm time is not saved on ESP32 flash, it is already saved on the RTC module.
+
+# 11/14/2024
+## Mode Selection
+### During normal operation, the plus and negative buttons will adjust the brightness of the lamps
+### These modes will be handled based on an interrupt service provider.
+- Update from WiFi at bootup
+- Setup manual time
+- Turn on Alarm
+- Set Alarm Time
+- Set UTC offset
