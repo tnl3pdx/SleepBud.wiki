@@ -24,4 +24,15 @@ Reference Datasheet: [TXS0108E](https://www.ti.com/lit/ds/symlink/txs0108e.pdf?t
 - Action 3: Single-color lighting for lamp section
 - (Opt) Action 4: Wait animations for WIFI connecting
 
+# 11/16/2024 (Truong)
 
+## Using Hue-Saturation-Value for color
+- FastLED provides both RGB and HSV color spectrums for addressing LEDs.
+- For the use of individual LED arrays (total of 6), adjusting the brightness of an LED using value is much faster
+
+## Custom Function: convert hours and mins for 7 segment
+- Using division and modulo, the hour and minute can be split into its places (in 10s and 1s).
+- This data is then sent to a helper function that sets each LED based on the selected digit and number provided.
+
+## Custom Function: set auxiliary LEDs
+- Due to the different manner of the configuration of setting up the 7-segment vs the mode/lamp LEDs, the function that housed both parts has now split into 2.
