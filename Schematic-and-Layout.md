@@ -24,5 +24,5 @@ Layout Version 1.2:
 [SleepBud PCB Layout V1.2.pdf](https://github.com/user-attachments/files/17759981/SleepBud.PCB.Layout.V1.2.pdf)
 
 
-Layout Version 1.4:
+Layout Version 1.5:
 [SleepBud PCB Layout V1.5 (1).pdf](https://github.com/user-attachments/files/17841161/SleepBud.PCB.Layout.V1.5.1.pdf)
