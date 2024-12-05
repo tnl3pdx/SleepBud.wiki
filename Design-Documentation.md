@@ -5,6 +5,9 @@
 
 -Revision v2 contains updated L0 and L1 to adjust to the feedback received on previous version. Design specifications were also updated.
 
+[Team 3 - Product Description Specification (PDS) Outline V3.pdf](https://github.com/user-attachments/files/18030831/Team.3.-.Product.Description.Specification.PDS.Outline.V3.pdf)
+
+
 ## Design Matrix
 [Team 3 - Design Matrix & AHP Methodologies-2.pdf](https://github.com/user-attachments/files/17528290/Team.3.-.Design.Matrix.AHP.Methodologies-2.pdf)
 
