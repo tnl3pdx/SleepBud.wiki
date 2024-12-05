@@ -12,5 +12,5 @@
 [ECE 411 - Group 3 - Functional Decomposition.pdf](https://github.com/user-attachments/files/17743964/ECE.411.-.Group.3.-.Functional.Decomposition.pdf)
 
 ## BOM
-[ECE 411 Group 3 - Bill of Materials .xlsx](https://github.com/user-attachments/files/17744883/ECE.411.Group.3.-.Bill.of.Materials.xlsx)
+[ECE 411 Group 3 - Bill of Materials v1.6.pdf](https://github.com/user-attachments/files/18017748/ECE.411.Group.3.-.Bill.of.Materials.v1.6.pdf)
 
