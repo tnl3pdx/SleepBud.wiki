@@ -14,3 +14,5 @@
 ## BOM
 [ECE 411 Group 3 - Bill of Materials v1.6.pdf](https://github.com/user-attachments/files/18017748/ECE.411.Group.3.-.Bill.of.Materials.v1.6.pdf)
 
+## Gantt Chart
+[SleepBud.pdf](https://github.com/user-attachments/files/18017835/SleepBud.pdf)
