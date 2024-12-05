@@ -1,3 +1,4 @@
+## Schematic
 [Link to Schematic Folder](https://github.com/tnl3pdx/SleepBud/tree/main/KiCad%20Schematics/SleepBud)
 
 Schematic Version 1.2:
@@ -16,7 +17,7 @@ Schematic Version 1.5:
 [SleepBud Schematic V1.5.pdf](https://github.com/user-attachments/files/18017709/SleepBud.Schematic.V1.5.pdf)
 
 
-
+## Layout
 Layout Version 1.0:
 [SleepBud Preliminary PCB V1.pdf](https://github.com/user-attachments/files/17657349/SleepBud.Preliminary.PCB.V1.pdf)
 
