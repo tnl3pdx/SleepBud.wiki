@@ -12,6 +12,11 @@ Schematic Version 1.4:
 [SleepBud Schematic V1.4.pdf](https://github.com/user-attachments/files/17841141/SleepBud.Schematic.V1.4.pdf)
 
 
+Schematic Version 1.5:
+[SleepBud Schematic V1.5.pdf](https://github.com/user-attachments/files/18017645/SleepBud.Schematic.V1.5.pdf)
+
+
+
 Layout Version 1.0:
 [SleepBud Preliminary PCB V1.pdf](https://github.com/user-attachments/files/17657349/SleepBud.Preliminary.PCB.V1.pdf)
 
