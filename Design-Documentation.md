@@ -9,6 +9,10 @@
 
 -Revision V3 contains 1 new must and 2 additional should.
 
+[Team 3 - Product Description Specification (PDS) Outline V4.pdf](https://github.com/user-attachments/files/18055842/Team.3.-.Product.Description.Specification.PDS.Outline.V4.pdf)
+-Revision V4 is the final version of the PDS. It contains the final requirements list with everything that was met. Also includes updates to the power supply description in L1 and design specification.
+
+
 ## Design Matrix
 [Team 3 - Design Matrix & AHP Methodologies-2.pdf](https://github.com/user-attachments/files/17528290/Team.3.-.Design.Matrix.AHP.Methodologies-2.pdf)
 
