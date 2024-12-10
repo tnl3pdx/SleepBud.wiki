@@ -26,7 +26,7 @@ V2: Description tables added
 
 [ECE 411 - Group 3 - Functional Decomposition V2.pdf](https://github.com/user-attachments/files/18069922/ECE.411.-.Group.3.-.Functional.Decomposition.V2.pdf)
 
-V3: Final version L1 and description tables updated to reflect final design
+V3: Final version, L1 and description tables updated to reflect final design
 
 [ECE 411 - Group 3 - Functional Decomposition V3.pdf](https://github.com/user-attachments/files/18070012/ECE.411.-.Group.3.-.Functional.Decomposition.V3.pdf)
 
