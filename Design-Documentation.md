@@ -32,7 +32,7 @@ V3: Final version, L1 and description tables updated to reflect final design
 
 
 ## BOM
-[ECE 411 Group 3 - Bill of Materials v1.6.pdf](https://github.com/user-attachments/files/18018788/ECE.411.Group.3.-.Bill.of.Materials.v1.6.pdf)
+[ECE 411 Group 3 - Bill of Materials v1.6.pdf](https://github.com/user-attachments/files/18121815/ECE.411.Group.3.-.Bill.of.Materials.v1.6.pdf)
 
 ## Gantt Chart
 [SleepBud.pdf](https://github.com/user-attachments/files/18017835/SleepBud.pdf)
