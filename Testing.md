@@ -17,5 +17,7 @@ https://github.com/user-attachments/assets/9251c38e-2d7f-42b9-8777-39a09b07669c
 
 
 **Working Practicum:**
+
+LEDs/Clock:
 https://github.com/user-attachments/assets/6a0192c0-ae8b-4bf7-b933-822264c93550
 
