@@ -11,7 +11,11 @@
 
 [Team 3 - Product Description Specification (PDS) Outline V4.pdf](https://github.com/user-attachments/files/18055842/Team.3.-.Product.Description.Specification.PDS.Outline.V4.pdf)
 
--Revision V4 is the final version of the PDS. It contains the final requirements list with everything that was met. Also includes updates to the power supply description in L1 and design specification.
+-Revision V4 includes updates to the power supply description in L1 and design specification.
+
+[Team 3 - Product Description Specification (PDS) Outline V5.pdf](https://github.com/user-attachments/files/18122141/Team.3.-.Product.Description.Specification.PDS.Outline.V5.pdf)
+
+-Revision V5 is the final version of the PDS that contains the requirements list with everything that was met. 
 
 
 ## Design Matrix
