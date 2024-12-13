@@ -21,3 +21,6 @@ https://github.com/user-attachments/assets/9251c38e-2d7f-42b9-8777-39a09b07669c
 LEDs/Clock:
 https://github.com/user-attachments/assets/6a0192c0-ae8b-4bf7-b933-822264c93550
 
+Full Demo:
+https://drive.google.com/file/d/1pgZUlvSpGb6liBFuFV6lNtJLRCyCCo6H/view?usp=drive_link
+
