@@ -25,3 +25,9 @@ Note: Alarm time is not saved on ESP32 flash, it is already saved on the RTC mod
 - Turn on Alarm
 - Set Alarm Time
 - Set UTC offset
+- Normal Mode
+
+# 12/12/2024 (Truong/Ameer)
+## Implemented Modes
+### For 2 modes (setup manual time and set alarm time), the menu should display numbers that represent the time, and the user should be able to edit these values using the buttons (plus, minus, select).
+### For 2 modes (enable alarm and enable update from NTP) the menu should display a binary value that represents the state of that mode. Plus should make it one while minus makes it 0.
